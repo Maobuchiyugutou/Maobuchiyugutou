@@ -4,7 +4,8 @@
 
 - **[Neo.mjs](https://github.com/neomjs/neo)** · Calendar · Accessibility · API docs<br>
   Improved calendar interactions, accessible form inputs, and static event documentation.<br>
-  <sub>[Merged contributions](https://github.com/neomjs/neo/pulls?q=is%3Apr+author%3AMaobuchiyugutou+is%3Amerged) · [#24629](https://github.com/neomjs/neo/pull/24629) · [#24597](https://github.com/neomjs/neo/pull/24597)</sub><br>
+  <sub>[Merged contributions](https://github.com/neomjs/neo/pulls?q=is%3Apr+author%3AMaobuchiyugutou+is%3Amerged) · [#24629](https://github.com/neomjs/neo/pull/24629) · [#24597](https://github.com/neomjs/neo/pull/24597)</sub>
+
   [![Neo.mjs contributor badge for Maobuchiyugutou](https://neomjs.com/badges/maobuchiyugutou-201200642/plate.svg)](https://neomjs.com/badges/maobuchiyugutou-201200642/)
 
 - **[Apache Otava](https://github.com/apache/otava)** · Data correctness<br>
