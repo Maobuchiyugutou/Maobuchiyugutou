@@ -1,4 +1,9 @@
-![Maobuchiyugutou — Open-source contributor](./assets/profile-header.svg)
+<picture>
+  <source media="(max-width: 900px)" srcset="./assets/profile-header-mobile.svg">
+  <img src="./assets/profile-header.svg" alt="Maobuchiyugutou — Open-source contributor">
+</picture>
+
+**Built by me:** [Locado](https://github.com/Maobuchiyugutou/locado) · [Review Summarisation with BART + LoRA](https://github.com/Maobuchiyugutou/review-summarization-bart-lora) · [AI Daily Report](https://github.com/Maobuchiyugutou/ai-daily-report)
 
 ## Selected contributions
 

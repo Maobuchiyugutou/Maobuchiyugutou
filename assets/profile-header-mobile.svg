@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-labelledby="title desc">
+<title id="title">Maobuchiyugutou — Open-source contributor</title>
+<desc id="desc">A simplified dark blue and emerald banner for narrow screens, with a large username and contributor description.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1220"/>
+    <stop offset="0.58" stop-color="#101d2f"/>
+    <stop offset="1" stop-color="#123b3a"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.9" cy="0.1" r="0.8">
+    <stop offset="0" stop-color="#55d6be" stop-opacity="0.2"/>
+    <stop offset="1" stop-color="#55d6be" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#b7c9e4" stroke-opacity="0.055"/>
+  </pattern>
+</defs>
+<rect width="800" height="300" rx="24" fill="url(#bg)"/>
+<rect width="800" height="300" rx="24" fill="url(#grid)"/>
+<rect width="800" height="300" rx="24" fill="url(#glow)"/>
+<rect x="48" y="54" width="6" height="160" rx="3" fill="#55d6be"/>
+<text x="82" y="132" fill="#f2f7fc" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Maobuchiyugutou</text>
+<text x="84" y="198" fill="#c0cede" font-family="Segoe UI, Arial, sans-serif" font-size="40">Open-source contributor</text>
+<text x="666" y="264" fill="#55d6be" fill-opacity="0.12" font-family="Consolas, monospace" font-size="92" font-weight="700">&lt;/&gt;</text>
+</svg>
